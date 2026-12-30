@@ -32,9 +32,9 @@
 **Goal:** Understand the JavaScript runtime and language mechanisms that Vue relies on.
 
 - [ ] 01. Scope, Hoisting & Closure
-  - [ ] Global, function, block, and module scope
-  - [ ] Lexical scope, scope chain, and variable shadowing
-  - [ ] `var`, `let`, and `const`
+  - [x] Global, function, block, and module scope
+  - [x] Lexical scope, scope chain, and variable shadowing
+  - [x] `var`, `let`, and `const`
   - [ ] Hoisting and Temporal Dead Zone (TDZ)
   - [ ] Closures and applications in Vue composables
 - [ ] 02. Execution Context & Call Stack
